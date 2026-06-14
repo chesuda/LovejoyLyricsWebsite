@@ -1,0 +1,89 @@
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    background: linear-gradient(180deg, #090d1a 0%, #171126 50%, #3d111d 100%);
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    overflow: hidden;
+    padding: 20px;
+}
+
+#container {
+    text-align: center;
+    max-width: 800px;
+    width: 100%;
+    margin-bottom: 40px;
+}
+
+p.song-title {
+    position: absolute;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    font-size: 2.5rem; 
+    font-family: sans-serif;
+    font-weight: 700;
+    margin: 0;
+    color: #ffffff; 
+    text-shadow: 
+        0 0 8px rgba(255, 255, 255, 0.8), 
+        0 0 20px rgba(239, 71, 111, 0.5);
+    background: transparent; 
+    white-space: nowrap; 
+}
+
+.album-art {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    width: 100px;
+    height: auto;
+    border-radius: 10px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+    opacity: 0.8;
+    transition: opacity 0.3s ease;
+}
+
+.album-art:hover {
+    opacity: 1; /* Highlights it slightly when you hover over it */
+}
+
+#lyrics {
+    font-size: 2.5rem; 
+    color: rgb(255, 255, 255);
+    font-weight: 700;
+    line-height: 1.4;
+    opacity: 1;
+    transition: opacity 0.2s ease-in-out;
+    text-shadow: 
+        0 0 8px rgba(255, 255, 255, 0.8), 
+        0 0 20px rgba(239, 71, 111, 0.5);
+}
+
+
+
+#bgSong {
+    position: fixed;
+    bottom: 30px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+#songPlayer {
+    width: 300px;
+    outline: none;
+}
